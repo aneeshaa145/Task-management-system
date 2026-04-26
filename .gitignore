@@ -1,1 +1,18 @@
 /admin.php
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Logs
+*.log
+
+# Temp
+tmp/
+cache/
+
+# Secrets
+.env
+config.local.php
